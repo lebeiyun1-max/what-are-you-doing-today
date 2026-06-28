@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>你今天在幹嘛</title>
+  <meta name="description" content="你今天在幹嘛？歡迎到我的便利貼留言板，大家都可以留言並保存在瀏覽器中。" />
+  <meta name="keywords" content="你今天在幹嘛, 留言板, 便利貼, 網頁" />
+  <meta name="robots" content="index, follow" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>你今天在幹嘛</h1>
+    <p>大家都可以留言，留言會保存在你的瀏覽器中。</p>
+    <button id="greetButton">點我顯示問候</button>
+  </header>
+
+  <main class="content">
+    <section class="note-panel">
+      <h2>便利貼留言板</h2>
+      <p>在下面寫下你的今天在幹嘛，留言會保存在你的瀏覽器中。未來可以再改成正式後端留言功能。</p>
+      <form id="noteForm" class="note-form">
+        <textarea id="noteText" rows="4" placeholder="請在這裡輸入你的留言..."></textarea>
+        <div class="form-actions">
+          <button type="submit">送出留言</button>
+        </div>
+      </form>
+      <div id="noteList" class="note-list"></div>
+    </section>
+
+    <section>
+      <h2>說明</h2>
+      <ol>
+        <li>在上方輸入留言，按下「送出留言」。</li>
+        <li>留言會顯示成便利貼卡片。</li>
+        <li>目前留言儲存在你的瀏覽器中，重新開啟瀏覽器後仍會保留。</li>
+      </ol>
+    </section>
+    <div id="message" class="message"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
